@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>비유브로우 부천점</title>
+  <meta property="og:title" content="비유브로우 부천점" />
+  <meta property="og:description" content="1:1 맞춤 디자인 반영구 눈썹 · 부천 상동" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Hahmlet:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --bg-soft: #F7F7F5;
+      --surface: #FFFFFF;
+      --ink: #1C1B1A;
+      --ink-sub: #66635E;
+      --ink-muted: #9A9691;
+      --accent: #1C1B1A;
+      --accent-soft: #F4F3F1;
+      --border: #EAE8E4;
+      --font-serif: "Hahmlet", "Noto Serif KR", Georgia, serif;
+      --font-en: "Bodoni Moda", "Hahmlet", Georgia, serif;
+      --font-body: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131312;
+        --bg-soft: #1C1C1A;
+        --surface: #131312;
+        --ink: #F5F4F2;
+        --ink-sub: #B5B1AB;
+        --ink-muted: #7C7872;
+        --accent: #F5F4F2;
+        --accent-soft: #222220;
+        --border: #2B2B28;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.75;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 34px 22px 24px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .brand-eyebrow {
+      display: block;
+      font-family: var(--font-en);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 6.2vw, 32px);
+      font-weight: 500;
+      line-height: 1.28;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .brand-tagline {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      color: var(--ink-sub);
+      margin: 0;
+      line-height: 1.55;
+      font-weight: 400;
+      word-break: keep-all;
+    }
+
+    .hero-logo-mark {
+      flex: 0 0 auto;
+      width: 52px;
+      height: auto;
+      display: block;
+      opacity: 0.92;
+    }
+
+    /* Minimal Underline Nav */
+    .quick-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .quick-nav {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding: 0 22px;
+      scrollbar-width: none;
+      min-width: 0;
+    }
+
+    .quick-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 13px 0 11px;
+      border-bottom: 1.5px solid transparent;
+      transition: color 0.18s, border-color 0.18s;
+      white-space: nowrap;
+    }
+
+    .nav-pill.active,
+    .nav-pill:active {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    /* Sections */
+    section {
+      padding: 44px 22px 6px;
+      scroll-margin-top: 52px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 500;
+      line-height: 1.35;
+      margin: 0 0 20px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .section-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0 22px;
+    }
+
+    /* Director */
+    .director-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 8px 0 12px;
+    }
+
+    .director-photo {
+      width: 210px;
+      max-width: 66%;
+      aspect-ratio: 4 / 4.6;
+      object-fit: cover;
+      object-position: center 45%;
+      display: block;
+      border-radius: 6px;
+      margin-bottom: 22px;
+    }
+
+    .director-role {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin: 0 0 10px;
+    }
+
+    .director-quote {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.65;
+      margin: 0 0 12px;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .director-desc {
+      margin: 0;
+      max-width: 420px;
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.8;
+      word-break: keep-all;
+    }
+
+    /* Menu List with Small Brow Thumbnails */
+    .menu-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .menu-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .menu-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .menu-header {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .menu-name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 500;
+      margin: 0;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .menu-time {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .menu-desc {
+      margin: 0 0 6px;
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .menu-rec {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+
+    .menu-thumb {
+      flex: 0 0 112px;
+      width: 112px;
+      height: 76px;
+      object-fit: contain;
+      padding: 6px;
+      background: #F8F7F4;
+      border-radius: 6px;
+      display: block;
+      margin-top: 2px;
+      border: 1px solid var(--border);
+    }
+
+    /* Benefit & Event */
+    .benefit-box {
+      padding: 22px 20px;
+      background: var(--bg-soft);
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .benefit-box:last-child {
+      margin-bottom: 0;
+    }
+
+    .benefit-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .benefit-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 500;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    .benefit-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+
+    .event-list {
+      margin: 12px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .event-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .event-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .event-name {
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .event-sub {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .event-val {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    /* Care Tabs */
+    .care-tabs {
+      display: flex;
+      gap: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .care-tab {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      font-weight: 500;
+      padding: 10px 0 11px;
+      border-bottom: 1.5px solid transparent;
+      cursor: pointer;
+      min-height: 44px;
+      transition: color 0.18s, border-color 0.18s;
+    }
+
+    .care-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    .care-panel {
+      display: none;
+    }
+
+    .care-panel.active {
+      display: block;
+    }
+
+    .notice-sub {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+    }
+
+    .notice-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .notice-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      background: transparent;
+      border-left: none;
+      border-right: none;
+      border-top: none;
+      color: var(--ink);
+      font-family: inherit;
+    }
+
+    .notice-check {
+      flex: 0 0 20px;
+      height: 20px;
+      border-radius: 999px;
+      border: 1px solid var(--ink-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: transparent;
+      margin-top: 3px;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+
+    .notice-item.checked .notice-check {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--bg);
+    }
+
+    .notice-text strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 600;
+      margin-bottom: 3px;
+      line-height: 1.45;
+    }
+
+    .notice-text span {
+      display: block;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .after-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .after-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .after-num {
+      flex: 0 0 22px;
+      font-family: var(--font-en);
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .after-text {
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.68;
+      word-break: keep-all;
+    }
+
+    .after-text strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .after-highlight {
+      display: inline-block;
+      margin-top: 6px;
+      color: var(--ink);
+      font-weight: 600;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 1px;
+      font-size: 13.5px;
+    }
+
+    /* Location & Info */
+    .info-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .info-row {
+      display: grid;
+      gap: 4px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .info-value {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .info-note {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Buttons */
+    .btn-group {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      transition: opacity 0.15s;
+    }
+
+    .btn:active {
+      opacity: 0.78;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    .btn-dark {
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      color: var(--bg);
+    }
+
+    .btn-kakao {
+      background: #FEE500;
+      border: 1px solid #FEE500;
+      color: #191919;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 44px 22px 24px;
+      font-family: var(--font-en);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+    }
+
+    /* Sticky Bottom Bar */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 95%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 12px 22px calc(12px + env(safe-area-inset-bottom));
+    }
+
+    .bottom-inner {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .cta-primary {
+      width: 100%;
+      min-height: 48px;
+      background: var(--ink);
+      color: var(--bg);
+      border: none;
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+    }
+
+    /* Booking Sheet */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.42);
+      z-index: 50;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .sheet-backdrop.open {
+      display: flex;
+    }
+
+    .sheet {
+      width: 100%;
+      max-width: 640px;
+      background: var(--bg);
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      padding: 24px 22px calc(28px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border);
+    }
+
+    .sheet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .sheet-title {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .sheet-close {
+      background: var(--bg-soft);
+      border: none;
+      color: var(--ink);
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .sheet-box {
+      background: var(--bg-soft);
+      border-radius: 8px;
+      padding: 16px;
+      font-size: 14px;
+      line-height: 1.75;
+      color: var(--ink);
+      margin-bottom: 12px;
+      user-select: text;
+      -webkit-user-select: text;
+      white-space: pre-line;
+    }
+
+    @media (min-width: 720px) {
+      .hero {
+        padding: 46px 24px 30px;
+      }
+      .menu-thumb {
+        flex: 0 0 132px;
+        width: 132px;
+        height: 88px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="hero-text">
+          <span class="brand-eyebrow">Beyou Brow Bucheon</span>
+          <h1 class="brand-title">비유브로우 부천점</h1>
+          <p class="brand-tagline">나에게 가장 잘 어울리는 자연스러움</p>
+        </div>
+        <img class="hero-logo-mark" src="logo-mark.png" alt="비유브로우 부천점 로고" />
+      </div>
+    </header>
+  </div>
+
+  <div class="quick-nav-wrap">
+    <nav class="quick-nav container" aria-label="빠른 이동">
+      <a class="nav-pill active" href="#director">원장 소개</a>
+      <a class="nav-pill" href="#menu">시술 소개</a>
+      <a class="nav-pill" href="#event">혜택</a>
+      <a class="nav-pill" href="#notice">주의사항</a>
+      <a class="nav-pill" href="#location">오시는 길</a>
+    </nav>
+  </div>
+
+  <main class="container">
+    <!-- Director -->
+    <section id="director">
+      <div class="director-wrap">
+        <img class="director-photo" src="director.jpg" alt="비유브로우 부천점 대표원장 김송희" />
+        <p class="director-role">대표원장 김송희</p>
+        <p class="director-quote">본연의 자연스러움은 살리고,<br />섬세함을 더하다.</p>
+        <p class="director-desc">개인의 분위기와 얼굴형을 고려한 1:1 맞춤 디자인으로, 원래 내 눈썹처럼 조화로운 아름다움을 완성합니다.</p>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Menu -->
+    <section id="menu">
+      <h2 class="section-title">시술 소개</h2>
+      <div class="menu-list">
+        <article class="menu-row">
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 class="menu-name">자연눈썹</h3>
+              <span class="menu-time">1시간 30분</span>
+            </div>
+            <p class="menu-desc">기존 눈썹 결을 따라 한 올 한 올 섬세하게 표현해 민낯에도 자연스럽게 어울리는 시술입니다.</p>
+            <p class="menu-rec">추천 · 전체적으로 눈썹 숱이 많은 분</p>
+          </div>
+          <img class="menu-thumb" src="menu-natural.png" alt="자연눈썹 기법 일러스트" />
+        </article>
+
+        <article class="menu-row">
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 class="menu-name">콤보눈썹</h3>
+              <span class="menu-time">1시간 40분</span>
+            </div>
+            <p class="menu-desc">자연스러운 결 표현과 은은한 음영을 함께 더해 빈 곳을 채우고 또렷한 인상을 만들어 드립니다.</p>
+            <p class="menu-rec">추천 · 잔흔이 있거나 숱이 부족한 분</p>
+          </div>
+          <img class="menu-thumb" src="menu-combo.png" alt="콤보눈썹 기법 일러스트" />
+        </article>
+
+        <article class="menu-row">
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 class="menu-name">수지눈썹</h3>
+              <span class="menu-time">2시간</span>
+            </div>
+            <p class="menu-desc">파우더로 메이크업한 듯 촘촘하고 부드러운 그라데이션으로 깔끔한 눈썹 라인을 완성합니다.</p>
+            <p class="menu-rec">추천 · 화장한 듯한 느낌을 원하거나 지성 피부인 분</p>
+          </div>
+          <img class="menu-thumb" src="menu-suji.png" alt="수지눈썹 기법 일러스트" />
+        </article>
+      </div>
+    </section>
+
+    <!-- Benefit -->
+    <section id="event">
+      <h2 class="section-title">할인 · 이벤트 혜택</h2>
+
+      <div class="benefit-box">
+        <span class="benefit-label">카카오톡 채널 혜택</span>
+        <h3 class="benefit-title">카카오톡 친구 추가 시 할인가 적용</h3>
+        <p class="benefit-desc">비유브로우 부천점 카카오톡 채널을 친구 추가하시면 할인 혜택이 적용됩니다.</p>
+        <div class="btn-group">
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_QdyPX/friend" target="_blank" rel="noopener">카카오톡 채널 친구 추가하기</a>
+        </div>
+      </div>
+
+      <div class="benefit-box">
+        <span class="benefit-label">상시 이벤트</span>
+        <h3 class="benefit-title">추가 할인 이벤트 안내</h3>
+        <ul class="event-list">
+          <li class="event-row">
+            <span class="event-name">재방문</span>
+            <span class="event-val">1만원 할인</span>
+          </li>
+          <li class="event-row">
+            <span class="event-name">가족 · 지인 소개</span>
+            <span class="event-val">1만원 할인</span>
+          </li>
+          <li class="event-row">
+            <div>
+              <span class="event-name">2인 이상 동반 예약</span>
+              <span class="event-sub">다른 날짜로 예약하셔도 적용 가능</span>
+            </div>
+            <span class="event-val">인당 1만원 할인</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Precautions -->
+    <section id="notice">
+      <h2 class="section-title">시술 전 · 후 주의사항</h2>
+
+      <div class="care-tabs" role="tablist" aria-label="시술 전후 주의사항">
+        <button type="button" class="care-tab active" role="tab" aria-selected="true" data-care="before">시술 전 안내</button>
+        <button type="button" class="care-tab" role="tab" aria-selected="false" data-care="after">시술 후 관리</button>
+      </div>
+
+      <div class="care-panel active" id="care-before" role="tabpanel">
+        <p class="notice-sub">더 좋은 결과를 위해 방문 전 아래 사항을 가볍게 확인해 주세요.</p>
+        <div class="notice-list" id="noticeList">
+          <button type="button" class="notice-item" data-key="drink">
+            <span class="notice-check">✓</span>
+            <span class="notice-text">
+              <strong>1. 음주 및 흡연은 피해주세요</strong>
+              <span>전날 음주를 하시면 시술 중 통증이 느껴질 수 있고, 회복과 결과에도 영향을 줄 수 있어요.</span>
+            </span>
+          </button>
+
+          <button type="button" class="notice-item" data-key="surgery">
+            <span class="notice-check">✓</span>
+            <span class="notice-text">
+              <strong>2. 미용 시술 및 수술은 피해주세요</strong>
+              <span>피부 자극을 줄 수 있는 모든 시술과 수술은 피해주셔야 해요.</span>
+            </span>
+          </button>
+
+          <button type="button" class="notice-item" data-key="makeup">
+            <span class="notice-check">✓</span>
+            <span class="notice-text">
+              <strong>3. 메이크업은 최소화해주세요</strong>
+              <span>시술 부위의 정확한 상태 확인을 위해 가벼운 메이크업만 해주세요.</span>
+            </span>
+          </button>
+
+          <button type="button" class="notice-item" data-key="trim">
+            <span class="notice-check">✓</span>
+            <span class="notice-text">
+              <strong>4. 눈썹 정리 · 각질 제거는 하지 말아주세요</strong>
+              <span>시술 결과에 영향을 줄 수 있어 눈썹 정리와 각질 제거는 피해주세요.</span>
+            </span>
+          </button>
+
+          <button type="button" class="notice-item" data-key="sleep">
+            <span class="notice-check">✓</span>
+            <span class="notice-text">
+              <strong>5. 시술 전 충분한 수면을 권장해요</strong>
+              <span>충분한 수면을 취하지 못하면 시술 중 통증이 느껴질 수 있어요.</span>
+            </span>
+          </button>
+
+          <button type="button" class="notice-item" data-key="medicine">
+            <span class="notice-check">✓</span>
+            <span class="notice-text">
+              <strong>6. 복용 중인 약이 있다면 미리 알려주세요</strong>
+              <span>복용 중인 약이 있다면 시술 전 꼭 말씀해주세요. (예: 항생제, 혈액응고 관련 약 등)</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="care-panel" id="care-after" role="tabpanel">
+        <p class="notice-sub">더 예쁜 눈썹으로 자리 잡을 수 있도록 시술 후 꼭 지켜주세요.</p>
+        <div class="after-list">
+          <div class="after-item">
+            <span class="after-num">01</span>
+            <div class="after-text"><strong>시술 후 24시간 동안은 눈썹에 물이 닿지 않도록</strong> 해주시고, 눈썹을 제외한 나머지 부위는 세안 가능해요.</div>
+          </div>
+
+          <div class="after-item">
+            <span class="after-num">02</span>
+            <div class="after-text">다음 날부터 전체 세안은 가능하지만, <strong>눈썹 부위는 문지르거나 비비지 않도록</strong> 주의해주세요.</div>
+          </div>
+
+          <div class="after-item">
+            <span class="after-num">03</span>
+            <div class="after-text">시술 후 <strong>3일간 음주, 땀을 많이 흘리는 격한 운동</strong>은 피해 주세요.</div>
+          </div>
+
+          <div class="after-item">
+            <span class="after-num">04</span>
+            <div class="after-text"><strong>7일간 수영, 목욕탕, 찜질방</strong> 이용은 피해 주세요.</div>
+          </div>
+
+          <div class="after-item">
+            <span class="after-num">05</span>
+            <div class="after-text"><strong>크림은 3일간 소량씩</strong> 톡톡 두드리듯 발라주세요.</div>
+          </div>
+
+          <div class="after-item">
+            <span class="after-num">06</span>
+            <div class="after-text">눈썹 화장 및 눈썹 부위 클렌징은 <strong>탈각이 모두 끝난 후부터</strong> 가능해요.</div>
+          </div>
+
+          <div class="after-item">
+            <span class="after-num">07</span>
+            <div class="after-text">
+              탈각은 개인차가 있지만 보통 <strong>7~10일 소요</strong>돼요.<br />
+              피부가 재생되면서 새살이 돋아 가려울 수 있어요.<br />
+              <span class="after-highlight">딱지는 억지로 뜯지 말아주세요!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section id="location">
+      <h2 class="section-title">오시는 길 · 매장 안내</h2>
+      <div class="info-list">
+        <div class="info-row">
+          <span class="info-label">위치</span>
+          <span class="info-value">경기도 부천시 상동로 109<br />상동역 6번 출구 도보 1분</span>
+          <span class="info-note">예약 확정 후 상세주소를 안내해 드립니다.</span>
+          <div class="btn-group">
+            <a class="btn btn-outline" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B6%80%EC%B2%9C%EC%8B%9C%20%EC%83%81%EB%8F%99%EB%A1%9C%20109" target="_blank" rel="noopener">네이버 지도로 위치 보기</a>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">영업시간</span>
+          <span class="info-value">화 ~ 일 11:00 ~ 20:00</span>
+          <span class="info-note">매주 월요일 휴무</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">주차 안내</span>
+          <span class="info-value">건물 내 무료 주차 가능</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">예약 방법</span>
+          <span class="info-value">카카오톡 채널 / 인스타 프로필 링크</span>
+          <div class="btn-group">
+            <a class="btn btn-kakao" href="https://pf.kakao.com/_QdyPX/chat" target="_blank" rel="noopener">카카오톡 채널로 예약하기</a>
+            <a class="btn btn-outline" href="https://link.inpock.co.kr/beyoubrow_bucheon" target="_blank" rel="noopener">인스타 프로필 링크 바로가기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      BEYOU BROW BUCHEON
+    </footer>
+  </main>
+
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <button type="button" class="cta-primary" id="openBookSheet">예약 및 문의 안내 보기</button>
+    </div>
+  </div>
+
+  <div class="sheet-backdrop" id="bookSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet">
+      <div class="sheet-header">
+        <h3 class="sheet-title" id="sheetTitle">예약 안내</h3>
+        <button type="button" class="sheet-close" id="closeBookSheet" aria-label="닫기">✕</button>
+      </div>
+      <div class="sheet-box" id="bookingTemplate">[비유브로우 부천점 예약 문의]
+• 성함 / 연락처 :
+• 희망 시술 (자연 / 콤보 / 수지) :
+• 희망 날짜 및 시간 :
+• 과거 눈썹 시술 여부 (유 / 무) :
+• 카카오톡 친구 추가 여부 :</div>
+      <p style="margin: 0 0 12px; font-size: 13px; color: var(--ink-sub); line-height: 1.55;">위 양식을 길게 눌러 복사한 뒤 아래 채널로 보내주시면 상세주소와 함께 안내해 드립니다.</p>
+      <div class="btn-group" style="margin-top: 0;">
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_QdyPX/chat" target="_blank" rel="noopener">카카오톡 채널로 바로 문의하기</a>
+        <a class="btn btn-dark" href="https://link.inpock.co.kr/beyoubrow_bucheon" target="_blank" rel="noopener">인스타 프로필 링크 바로가기</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const navPills = document.querySelectorAll('.nav-pill');
+    navPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        navPills.forEach((p) => p.classList.remove('active'));
+        pill.classList.add('active');
+      });
+    });
+
+    document.querySelectorAll('.care-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.care;
+        document.querySelectorAll('.care-tab').forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        document.getElementById('care-before').classList.toggle('active', target === 'before');
+        document.getElementById('care-after').classList.toggle('active', target === 'after');
+      });
+    });
+
+    document.querySelectorAll('.notice-item').forEach((item) => {
+      const key = 'beyou_notice_' + item.dataset.key;
+      if (localStorage.getItem(key) === '1') {
+        item.classList.add('checked');
+      }
+      item.addEventListener('click', () => {
+        const next = !item.classList.contains('checked');
+        item.classList.toggle('checked', next);
+        try {
+          if (next) localStorage.setItem(key, '1');
+          else localStorage.removeItem(key);
+        } catch (e) {}
+      });
+    });
+
+    const bookSheet = document.getElementById('bookSheet');
+    document.getElementById('openBookSheet').addEventListener('click', () => {
+      bookSheet.classList.add('open');
+    });
+    document.getElementById('closeBookSheet').addEventListener('click', () => {
+      bookSheet.classList.remove('open');
+    });
+    bookSheet.addEventListener('click', (e) => {
+      if (e.target === bookSheet) bookSheet.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
